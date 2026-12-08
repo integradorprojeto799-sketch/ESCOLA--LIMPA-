@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Escola Limpa</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- MENU LATERAL -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">🌱</div>
+            <h2>Escola<br><span>Limpa</span></h2>
+            <p>Juntos por uma<br>escola melhor!</p>
+        </div>
+
+        <nav class="menu">
+
+            <a href="#" class="menu-item active" data-section="dashboard">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="#" class="menu-item" data-section="acoes">
+                <span>🌿</span> Ações Sustentáveis
+            </a>
+
+            <a href="#" class="menu-item" data-section="relatorios">
+                <span>▥</span> Relatórios
+            </a>
+
+            <a href="#" class="menu-item" data-section="conquistas">
+                <span>🏆</span> Conquistas
+            </a>
+
+            <a href="#" class="menu-item" data-section="perfil">
+                <span>👤</span> Perfil
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="earth-icon">🌎</div>
+            <p>Por uma escola<br>mais consciente!</p>
+
+            <a href="telainicial.html" class="logout">
+                ↪ Sair
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content">
+
+        <!-- CABEÇALHO -->
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <div class="page-title">
+                <h1>🌿 Dashboard</h1>
+                <p>Acompanhe nossas ações por uma escola mais limpa e sustentável!</p>
+            </div>
+
+            <div class="user-area">
+
+                <button class="notification" id="notificationBtn">
+                    🔔 <span class="notification-count">2</span>
+                </button>
+
+                <div class="user-avatar">👨🏻‍🎓</div>
+
+                <div class="user-info">
+                    <strong>Olá, Aluno(a)!</strong>
+                    <small>Estudante</small>
+                </div>
+
+                <button class="profile-arrow" id="profileBtn">⌄</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- SEÇÃO DASHBOARD -->
+        <section class="dashboard-section">
+
+            <!-- BANNER -->
+            <section class="hero-banner">
+
+                <div class="hero-photo"></div>
+
+                <div class="hero-text">
+
+                    <span>🌱 NOSSA ESCOLA, NOSSO FUTURO</span>
+
+                    <h2>
+                        Uma escola limpa<br>
+                        começa com<br>
+                        <em>pequenas atitudes!</em>
+                    </h2>
+
+                    <p>
+                        Cuide do nosso ambiente<br>
+                        e faça a diferença!
+                    </p>
+
+                </div>
+
+                <div class="hero-plant">🌍</div>
+
+            </section>
+
+
+            <!-- INDICADORES -->
+            <section class="stats-grid">
+
+                <article class="stat-card">
+                    <div class="stat-icon green">🗑️</div>
+
+                    <div>
+                        <h2>98%</h2>
+                        <p>Lixo descartado<br>corretamente</p>
+                    </div>
+
+                    <span class="growth">↑ 2%</span>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon blue">🧹</div>
+
+                    <div>
+                        <h2>95%</h2>
+                        <p>Espaços organizados</p>
+                    </div>
+
+                    <span class="growth blue-growth">↑ 1%</span>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon cyan">💧</div>
+
+                    <div>
+                        <h2>100%</h2>
+                        <p>Economia de água</p>
+                    </div>
+
+                    <span class="growth cyan-growth">↑ 0%</span>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon green">🍃</div>
+
+                    <div>
+                        <h2>120 kg</h2>
+                        <p>Resíduos reciclados</p>
+                    </div>
+
+                    <span class="growth">↑ 5%</span>
+                </article>
+
+            </section>
+
+
+            <!-- GRÁFICOS E CONQUISTAS -->
+            <section class="middle-grid">
+
+                <!-- PROGRESSO -->
+                <article class="card progress-card">
+
+                    <h3>🌿 Progresso das Ações</h3>
+
+                    <div class="progress-content">
+
+                        <div class="donut">
+                            <div>
+                                <strong>95%</strong>
+                            </div>
+                        </div>
+
+                        <div class="legend">
+
+                            <p>
+                                <span class="dot completed"></span>
+                                Concluídas
+                                <strong>95%</strong>
+                            </p>
+
+                            <p>
+                                <span class="dot pending"></span>
+                                Em andamento
+                                <strong>5%</strong>
+                            </p>
+
+                            <p>
+                                <span class="dot waiting"></span>
+                                Pendentes
+                                <strong>0%</strong>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="goal">Meta do mês</p>
+
+                </article>
+
+
+                <!-- IMPACTO AMBIENTAL -->
+                <article class="card chart-card" id="relatorios">
+
+                    <h3>📊 Impacto Ambiental</h3>
+
+                    <div class="chart-container">
+
+                        <div class="chart-y">
+                            <span>100</span>
+                            <span>75</span>
+                            <span>50</span>
+                            <span>25</span>
+                            <span>0</span>
+                        </div>
+
+                        <div class="chart">
+                            <div class="chart-grid"></div>
+
+                            <svg viewBox="0 0 500 180"
+                                 preserveAspectRatio="none">
+
+                                <defs>
+                                    <linearGradient id="chartFill"
+                                        x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%"
+                                            stop-color="#16a34a"
+                                            stop-opacity=".30"/>
+                                        <stop offset="100%"
+                                            stop-color="#16a34a"
+                                            stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <polygon
+                                    points="0,125 100,100 200,82 300,60 400,38 500,15 500,180 0,180"
+                                    fill="url(#chartFill)"
+                                />
+
+                                <polyline
+                                    points="0,125 100,100 200,82 300,60 400,38 500,15"
+                                    fill="none"
+                                    stroke="#079b3b"
+                                    stroke-width="4"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+
+                                <circle cx="0" cy="125" r="7" fill="#079b3b"/>
+                                <circle cx="100" cy="100" r="7" fill="#079b3b"/>
+                                <circle cx="200" cy="82" r="7" fill="#079b3b"/>
+                                <circle cx="300" cy="60" r="7" fill="#079b3b"/>
+                                <circle cx="400" cy="38" r="7" fill="#079b3b"/>
+                                <circle cx="500" cy="15" r="7" fill="#079b3b"/>
+
+                            </svg>
+
+                            <div class="chart-months">
+                                <span>Jan</span>
+                                <span>Fev</span>
+                                <span>Mar</span>
+                                <span>Abr</span>
+                                <span>Mai</span>
+                                <span>Jun</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CONQUISTAS -->
+                <article class="card achievements" id="conquistas">
+
+                    <h3>⭐ Suas Conquistas</h3>
+
+                    <div class="achievement-content">
+
+                        <div class="medal">🏅</div>
+
+                        <div>
+                            <h4>Guardião da Escola</h4>
+                            <p>
+                                Parabéns por manter<br>
+                                a escola limpa!
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <button class="green-button" id="achievementsBtn">
+                        Ver todas →
+                    </button>
+
+                </article>
+
+            </section>
+
+
+            <!-- PARTE INFERIOR -->
+            <section class="bottom-grid">
+
+                <!-- ATIVIDADES -->
+                <article class="card activities" id="acoes">
+
+                    <h3>◷ Atividades Recentes</h3>
+
+                    <div class="activity-list">
+
+                        <div class="activity">
+                            <span>✓</span>
+                            <p>Você ajudou a separar o lixo corretamente!</p>
+                            <small>Hoje às 08:30</small>
+                        </div>
+
+                        <div class="activity">
+                            <span>✓</span>
+                            <p>A sala do 2º ano foi organizada.</p>
+                            <small>Ontem às 16:20</small>
+                        </div>
+
+                        <div class="activity">
+                            <span>✓</span>
+                            <p>Você economizou água no bebedouro.</p>
+                            <small>Ontem às 15:10</small>
+                        </div>
+
+                    </div>
+
+                    <button class="text-button" id="activitiesBtn">
+                        Ver atividades
+                    </button>
+
+                </article>
+
+
+                <!-- MENSAGEM -->
+                <article class="motivation">
+
+                    <div class="plant">🌱</div>
+
+                    <h2>
+                        Juntos, construímos<br>
+                        uma escola mais limpa,<br>
+                        saudável e sustentável!
+                    </h2>
+
+                </article>
+
+
+                <!-- DICAS -->
+                <article class="card tips">
+
+                    <h3>🍃 Dicas Sustentáveis</h3>
+
+                    <p>🟢 Descarte o lixo corretamente.</p>
+                    <p>🟢 Mantenha os espaços organizados.</p>
+                    <p>🟢 Economize água e energia.</p>
+                    <p>🟢 Cuide da natureza!</p>
+
+                    <div class="lightbulb">💡</div>
+
+                </article>
+
+            </section>
+
+            <footer class="footer">
+                🌱 Escola Limpa | Educação Ambiental
+                <span>© 2026 - Todos os direitos reservados.</span>
+            </footer>
+
+        </section>
+
+
+        <!-- AVISO -->
+        <div class="toast" id="toast"></div>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
